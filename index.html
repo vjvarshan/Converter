@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Converter</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="card">
+    <h1>Converter</h1>
+
+    <!-- Category -->
+    <select id="category">
+      <option value="temperature">Temperature</option>
+      <option value="mass">Mass</option>
+      <option value="area">Area</option>
+      <option value="length">Length</option>
+      <option value="volume">Volume</option>
+    </select>
+
+    <!-- Value -->
+    <input type="number" id="value" placeholder="Enter value" />
+
+    <!-- Units -->
+    <div class="row">
+      <select id="from"></select>
+      <select id="to"></select>
+    </div>
+
+    <!-- Result -->
+    <div class="result" id="result">—</div>
+  </div>
+</div>
+
+<!-- Link external JS -->
+<script src="script.js"></script>
+</body>
+</html>
